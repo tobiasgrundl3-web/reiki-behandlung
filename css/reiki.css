@@ -64,8 +64,8 @@ h2.big { font-size: clamp(1.9rem, 3.4vw, 2.7rem); color: var(--green-dark); font
 /* ---------- 4. Sitzung ---------- */
 .r-session { background: var(--white); }
 .r-session header { max-width: 720px; margin: 0 auto 64px; }
-.r-session-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 72px; align-items: center; }
-.r-session-photo { --ar: 4 / 3; border-radius: 22px; position: relative; overflow: hidden; box-shadow: 0 30px 60px rgba(58,84,64,0.13); }
+.r-session-grid { display: grid; grid-template-columns: 5fr 6fr; gap: 72px; align-items: center; }
+.r-session-photo { --ar: 4 / 5; border-radius: 22px; position: relative; overflow: hidden; box-shadow: 0 30px 60px rgba(58,84,64,0.13); }
 .r-session-photo::after { content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: radial-gradient(circle at 28% 18%, rgba(255,240,205,0.4), transparent 58%); mix-blend-mode: soft-light; animation: drift 24s ease-in-out infinite alternate; }
 .points { position: relative; padding-left: 62px; display: flex; flex-direction: column; gap: 44px; }
 .points::before { content: ''; position: absolute; left: 21px; top: 22px; bottom: 22px; width: 0; border-left: 1px solid var(--gold); transform-origin: top; transform: scaleY(0); transition: transform 2.6s ease; }
@@ -164,7 +164,7 @@ h2.big { font-size: clamp(1.9rem, 3.4vw, 2.7rem); color: var(--green-dark); font
   .r-what header, .r-session header, .r-senses header, .r-expect header, .r-curious header, .r-glance header { margin-bottom: 40px; }
   .r-what-photo { max-width: 380px; }
   .r-roots-photo { max-width: 320px; }
-  .r-session-photo { --ar: 4 / 3; }
+  .r-session-photo { --ar: 4 / 5; max-width: 440px; width: 100%; margin: 0 auto; }
   .senses { grid-template-columns: 1fr; gap: 56px; }
   .sense-photo, .sense:nth-child(2) .sense-photo { max-width: 260px; --ar: 3 / 4; }
   .expect-grid { grid-template-columns: 1fr; gap: 44px; }
