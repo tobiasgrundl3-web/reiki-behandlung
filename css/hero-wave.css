@@ -1,0 +1,8 @@
+/* Wiegende Doppelwelle am unteren Rand der Hero-Bereiche (Pulsing, Reiki, Startseite) */
+.hero-wave { position: absolute; left: 0; right: 0; bottom: -1px; height: 110px; overflow: hidden; z-index: 2; line-height: 0; pointer-events: none; }
+.hero-wave svg { position: absolute; bottom: 0; left: 0; width: 200%; height: 100%; }
+.hero-wave .w1 { animation: sway 38s linear infinite; }
+.hero-wave .w2 { animation: sway 56s linear infinite reverse; }
+@keyframes sway { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (max-width: 600px) { .hero-wave { height: 80px; } }
+@media (prefers-reduced-motion: reduce) { .hero-wave .w1, .hero-wave .w2 { animation: none; } }

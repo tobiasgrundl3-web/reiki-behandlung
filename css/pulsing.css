@@ -31,12 +31,6 @@ h2.big { font-size: clamp(1.9rem, 3.6vw, 2.8rem); color: var(--green-dark); }
 .float.f3 { width: 110px; height: 110px; right: 4%; top: 60%; animation-delay: -6s; }
 @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-22px); } }
 
-/* wiegende Welle am unteren Rand des Heros */
-.hero-wave { position: absolute; left: 0; right: 0; bottom: -1px; height: 110px; overflow: hidden; z-index: 2; line-height: 0; }
-.hero-wave svg { position: absolute; bottom: 0; left: 0; width: 200%; height: 100%; }
-.hero-wave .w1 { animation: sway 38s linear infinite; }
-.hero-wave .w2 { animation: sway 56s linear infinite reverse; }
-@keyframes sway { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* ---------- 2. Einführung ---------- */
 .p-intro { background: var(--cream); position: relative; overflow: hidden; padding-top: 100px; }
@@ -231,6 +225,6 @@ h2.big { font-size: clamp(1.9rem, 3.6vw, 2.8rem); color: var(--green-dark); }
   .hero-terms span:not(:last-child)::after { margin-left: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .float, .hero-wave .w1, .hero-wave .w2, .flow-wave .dot { animation: none; }
+  .float, .flow-wave .dot { animation: none; }
   .flow-steps::before { transition: none; transform: scaleY(1); }
 }

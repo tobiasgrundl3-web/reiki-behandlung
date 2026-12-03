@@ -357,7 +357,7 @@
     .mobile-menu .ml.active { color: var(--gold); }
 
     /* HOME HERO (kompakter) */
-    #hero.home-hero { min-height: 78vh; }
+    #hero.home-hero { min-height: 78vh; padding-bottom: 110px; }
     .home-hero .hero-grid { max-width: 760px; }
 
     /* MARLENE */
@@ -411,10 +411,11 @@
     /* Mobil: kleineres Logo und mehr Luft über dem Hero-Text */
     @media (max-width: 900px) {
       .nav-logo-img { width: 54px; height: 54px; }
-      #hero.home-hero { padding-top: 128px; padding-bottom: 72px; min-height: 86vh; min-height: 86svh; }
+      #hero.home-hero { padding-top: 128px; padding-bottom: 110px; min-height: 86vh; min-height: 86svh; }
     }
     @media (max-width: 600px) { .nav-logo-img { width: 50px; height: 50px; } }
   </style>
+  <link rel="stylesheet" href="css/hero-wave.css">
   <link rel="stylesheet" href="css/contact.css">
   <link rel="stylesheet" href="css/header.css">
 </head>
@@ -461,11 +462,11 @@
       </div>
     </div>
   </div>
+  <div class="hero-wave" aria-hidden="true">
+    <svg class="w2" viewBox="0 0 2880 110" preserveAspectRatio="none"><path d="M0,70 C180.0,48 180.0,48 360.0,70 S540.0,92 720,70 C900.0,48 900.0,48 1080.0,70 S1260.0,92 1440,70 C1620.0,48 1620.0,48 1800.0,70 S1980.0,92 2160,70 C2340.0,48 2340.0,48 2520.0,70 S2700.0,92 2880,70 L2880,110 L0,110 Z" fill="rgba(255,255,255,0.38)"/></svg>
+    <svg class="w1" viewBox="0 0 2880 110" preserveAspectRatio="none"><path d="M0,84 C180.0,68 180.0,68 360.0,84 S540.0,100 720,84 C900.0,68 900.0,68 1080.0,84 S1260.0,100 1440,84 C1620.0,68 1620.0,68 1800.0,84 S1980.0,100 2160,84 C2340.0,68 2340.0,68 2520.0,84 S2700.0,100 2880,84 L2880,110 L0,110 Z" fill="#FFFFFF"/></svg>
+  </div>
 </section>
-
-<div class="wave" style="background:var(--cream);">
-  <svg viewBox="0 0 1440 48" preserveAspectRatio="none" style="height:48px;"><path d="M0,32 C360,48 1080,16 1440,32 L1440,48 L0,48 Z" fill="#ffffff"/></svg>
-</div>
 
 <!-- MARLENE -->
 <section id="marlene">
