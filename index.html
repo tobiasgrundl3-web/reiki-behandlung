@@ -365,10 +365,7 @@
     .marlene-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 64px; align-items: center; }
     .marlene-photo {
       aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden;
-      background: var(--beige); border: 2px dashed var(--beige-dark);
-      display: flex; align-items: center; justify-content: center; text-align: center;
-      color: var(--text-muted); font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase;
-      padding: 24px;
+      background: var(--beige); box-shadow: 0 24px 50px rgba(58,84,64,0.13);
     }
     .marlene-photo img { width: 100%; height: 100%; object-fit: cover; }
     .marlene-text h2 { font-size: clamp(1.9rem, 3.5vw, 2.7rem); color: var(--green-dark); margin-bottom: 8px; }
@@ -473,8 +470,7 @@
   <div class="inner">
     <div class="marlene-grid">
       <div class="marlene-photo reveal">
-        <!-- Foto einsetzen: <img src="img/marlene.jpg" alt="Marlene Krinninger"> -->
-        <span>Foto von Marlene<br>folgt</span>
+        <img src="img/marlene.jpg" alt="Marlene Krinninger in ihrer Praxis in Ortenburg vor dem Lebensbaum" width="1086" height="1358" loading="lazy" decoding="async">
       </div>
       <div class="marlene-text">
         <span class="section-label reveal">Über mich</span>
